@@ -8,6 +8,7 @@ Documenting my transition from Full Stack Development into DevOps Engineering �
 
 - [x] Day 1: What is DevOps? Why DevOps?
 - [x] Day 2: SDLC (Software Development Life Cycle)
+- [x] Day 3: Prerequisites for Learning DevOps
 
 ---
 
@@ -46,3 +47,36 @@ A DevOps engineer's role starts from the Building phase onwards. While Planning,
 
 ---
 
+## Day 3: Prerequisites for Learning DevOps
+
+**What I learned:**
+
+- A DevOps engineer doesn't interact directly with the customer — requirements pass through multiple roles first
+- Flow: Customer → Business Analyst (BRD) → Product Manager (prioritization) → Product Owner (Epics/Features) → Software Architect (HLD/LLD) → Development Team
+- DevOps engineers provide infrastructure (Kubernetes clusters, Docker files, Git repos) for developers to build on
+- Developer, QE, DBA, and DevOps Engineer work together as one **Scrum team**, following **Sprint** cycles (2-3 weeks)
+- Introduced to **Jira** — understood Epics, Stories, and how work is tracked within a sprint
+
+**Key takeaway:**
+
+A DevOps engineer's role goes beyond setup — it also involves identifying gaps in the SDLC to speed up delivery. In the shared example, an org reduced delivery time from 3 months to 2 months through better DevOps practices.
+
+---
+
+
+
+## Day 4: Virtual Machines & Virtualization
+
+**What I learned:**
+- Efficiency analogy: a 1-acre plot with one house wastes land, while renting out the spare land uses it well
+- Problem: a company buys 5 servers for 5 teams, and an app using only 5 GB of a 50 GB server wastes the rest
+- **Virtualization**: install a **hypervisor** (software that creates VMs) on one physical server and create as many virtual servers as needed
+- A **VM** is a virtual computer with its own virtual CPU, memory, storage and OS
+- VMs are separated by **logical isolation** (done by software, not physical separation), so one VM does not depend on another
+- DevOps is all about improving efficiency, and virtualization is one way to do it
+
+**Key takeaway:**
+Instead of one physical server per app, one server can host many isolated VMs. This uses hardware efficiently and saves cost.
+
+
+---
