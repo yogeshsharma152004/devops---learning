@@ -9,6 +9,8 @@ Documenting my transition from Full Stack Development into DevOps Engineering �
 - [x] Day 1: What is DevOps? Why DevOps?
 - [x] Day 2: SDLC (Software Development Life Cycle)
 - [x] Day 3: Prerequisites for Learning DevOps
+- [x] Day 3: Virtual Machines & Virtualization
+- [x] Day 4: Creating VMs on AWS (EC2) and Automation
 
 ---
 
@@ -65,7 +67,7 @@ A DevOps engineer's role goes beyond setup — it also involves identifying gaps
 
 
 
-## Day 4: Virtual Machines & Virtualization
+## Day 3: Virtual Machines & Virtualization
 
 **What I learned:**
 - Efficiency analogy: a 1-acre plot with one house wastes land, while renting out the spare land uses it well
@@ -77,6 +79,20 @@ A DevOps engineer's role goes beyond setup — it also involves identifying gaps
 
 **Key takeaway:**
 Instead of one physical server per app, one server can host many isolated VMs. This uses hardware efficiently and saves cost.
+
+---
+
+## Day 4: Creating VMs on AWS (EC2) and Automation
+
+**What I learned:**
+- On AWS or Azure, a VM (EC2 instance) is created by sending a request, and the cloud responds with details such as the IP address
+- Manual creation works for 1-2 VMs, but creating 100+ VMs in a day needs automation
+- AWS exposes the **EC2 API**, so scripts can create instances instead of using the UI
+- Every API request must be **valid**, **authenticated** and **authorized**
+- Ways to automate: AWS CLI, AWS API/SDKs, CloudFormation, CDK, and Terraform (works across clouds)
+
+**Key takeaway:**
+A DevOps engineer writes scripts so that VMs can be created in any number, at any time, without manual work.
 
 
 ---
